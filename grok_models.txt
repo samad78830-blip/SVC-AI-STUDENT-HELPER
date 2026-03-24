@@ -1,0 +1,4 @@
+{
+  "code": "The caller does not have permission to execute the specified operation",
+  "error": "Your newly created team doesn't have any credits or licenses yet. You can purchase those on https://console.x.ai/team/97c694ce-c8f2-42e1-9b4b-62fc9aa7d28c."
+}
